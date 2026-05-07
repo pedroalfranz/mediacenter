@@ -1,0 +1,10 @@
+# Mídia - não sobe pro git (arquivos grandes)
+downloads/
+filmes/
+series/
+
+# Configs das aplicações (contém senhas e API keys)
+config/
+
+# Diretórios de dados criados automaticamente
+.env
